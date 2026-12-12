@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 B.Tech 1st Year Student in Computer Science (Data Science)<br>💻 Passionate about programming, data science, and problem solving<br>🌱 Currently learning Python, Data Structures, and Git<br>🚀 Building projects to improve my coding skills<br>📚 Always curious to learn new technologies<br>
+🎓 B.Tech 2nd Year Student in Computer Science (Data Science)<br>💻 Passionate about programming, data science, and problem solving<br>🌱 Currently learning Python, Data Structures, and Git<br>🚀 Building projects to improve my coding skills<br>📚 Always curious to learn new technologies<br>
 
 
 ## 🌐 Socials:
